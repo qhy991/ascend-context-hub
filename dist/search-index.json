@@ -1,0 +1,499 @@
+{
+  "version": "1.0.0",
+  "documents": [
+    {
+      "id": "ascendc/ascendc-add",
+      "name": "ascendc-add",
+      "description": "element-wise addition of two tensors",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "simd",
+        "elementwise"
+      ],
+      "tokens": [
+        "add",
+        "of",
+        "two",
+        "simd",
+        "tensors",
+        "vector",
+        "elementwise",
+        "ascendc",
+        "element-wise",
+        "ascend",
+        "addition",
+        "npu"
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-datascopy",
+      "name": "ascendc-datascopy",
+      "description": "copy data between global and local memory",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "mte",
+        "memory",
+        "datamovement"
+      ],
+      "tokens": [
+        "datascopy",
+        "between",
+        "global",
+        "data",
+        "copy",
+        "mte",
+        "memory",
+        "local",
+        "ascendc",
+        "ascend",
+        "datamovement",
+        "and",
+        "npu"
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-datascopypad",
+      "name": "ascendc-datascopypad",
+      "description": "copy data with padding support",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "mte",
+        "memory",
+        "datamovement",
+        "padding"
+      ],
+      "tokens": [
+        "support",
+        "data",
+        "with",
+        "padding",
+        "copy",
+        "mte",
+        "ascendc",
+        "ascend",
+        "datamovement",
+        "datascopypad",
+        "memory",
+        "npu"
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-div",
+      "name": "ascendc-div",
+      "description": "element-wise division of two tensors",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "simd",
+        "elementwise"
+      ],
+      "tokens": [
+        "of",
+        "two",
+        "division",
+        "simd",
+        "tensors",
+        "div",
+        "vector",
+        "elementwise",
+        "ascendc",
+        "element-wise",
+        "ascend",
+        "npu"
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-exp",
+      "name": "ascendc-exp",
+      "description": "element-wise exponential function",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "math",
+        "activation"
+      ],
+      "tokens": [
+        "exp",
+        "exponential",
+        "function",
+        "vector",
+        "math",
+        "activation",
+        "ascendc",
+        "element-wise",
+        "ascend",
+        "npu"
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-gelu",
+      "name": "ascendc-gelu",
+      "description": "gelu activation function approximation",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "activation"
+      ],
+      "tokens": [
+        "gelu",
+        "approximation",
+        "activation",
+        "vector",
+        "ascendc",
+        "function",
+        "ascend",
+        "npu"
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-layernorm",
+      "name": "ascendc-layernorm",
+      "description": "layer normalization operation",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "normalization"
+      ],
+      "tokens": [
+        "layer",
+        "vector",
+        "operation",
+        "ascendc",
+        "normalization",
+        "layernorm",
+        "ascend",
+        "npu"
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-matmul",
+      "name": "ascendc-matmul",
+      "description": "matrix multiplication via cube unit",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "cube",
+        "matmul",
+        "matrix"
+      ],
+      "tokens": [
+        "via",
+        "cube",
+        "npu",
+        "multiplication",
+        "ascendc",
+        "matrix",
+        "ascend",
+        "unit",
+        "matmul"
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-max",
+      "name": "ascendc-max",
+      "description": "element-wise maximum of two tensors",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "simd",
+        "elementwise"
+      ],
+      "tokens": [
+        "of",
+        "two",
+        "maximum",
+        "simd",
+        "tensors",
+        "max",
+        "vector",
+        "elementwise",
+        "ascendc",
+        "element-wise",
+        "ascend",
+        "npu"
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-min",
+      "name": "ascendc-min",
+      "description": "element-wise minimum of two tensors",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "simd",
+        "elementwise"
+      ],
+      "tokens": [
+        "of",
+        "two",
+        "simd",
+        "min",
+        "minimum",
+        "tensors",
+        "vector",
+        "elementwise",
+        "ascendc",
+        "element-wise",
+        "ascend",
+        "npu"
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-mul",
+      "name": "ascendc-mul",
+      "description": "element-wise multiplication of two tensors",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "simd",
+        "elementwise"
+      ],
+      "tokens": [
+        "of",
+        "two",
+        "simd",
+        "tensors",
+        "multiplication",
+        "vector",
+        "elementwise",
+        "ascendc",
+        "element-wise",
+        "ascend",
+        "mul",
+        "npu"
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-pipebarrier",
+      "name": "ascendc-pipebarrier",
+      "description": "pipeline barrier synchronization",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "sync",
+        "pipeline",
+        "barrier"
+      ],
+      "tokens": [
+        "pipeline",
+        "sync",
+        "synchronization",
+        "ascendc",
+        "ascend",
+        "barrier",
+        "pipebarrier",
+        "npu"
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-reducemax",
+      "name": "ascendc-reducemax",
+      "description": "maximum reduction along tensor elements",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "reduction"
+      ],
+      "tokens": [
+        "maximum",
+        "reduction",
+        "vector",
+        "tensor",
+        "ascendc",
+        "reducemax",
+        "ascend",
+        "elements",
+        "along",
+        "npu"
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-reducesum",
+      "name": "ascendc-reducesum",
+      "description": "sum reduction along tensor elements",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "reduction"
+      ],
+      "tokens": [
+        "sum",
+        "reduction",
+        "vector",
+        "reducesum",
+        "tensor",
+        "ascendc",
+        "ascend",
+        "elements",
+        "along",
+        "npu"
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-relu",
+      "name": "ascendc-relu",
+      "description": "relu activation function",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "activation"
+      ],
+      "tokens": [
+        "relu",
+        "activation",
+        "vector",
+        "ascendc",
+        "function",
+        "ascend",
+        "npu"
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-sigmoid",
+      "name": "ascendc-sigmoid",
+      "description": "sigmoid activation function",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "activation"
+      ],
+      "tokens": [
+        "npu",
+        "activation",
+        "vector",
+        "ascendc",
+        "function",
+        "ascend",
+        "sigmoid"
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-softmax",
+      "name": "ascendc-softmax",
+      "description": "softmax activation along last dimension",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "softmax",
+        "activation"
+      ],
+      "tokens": [
+        "last",
+        "dimension",
+        "activation",
+        "vector",
+        "ascendc",
+        "softmax",
+        "ascend",
+        "along",
+        "npu"
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-sqrt",
+      "name": "ascendc-sqrt",
+      "description": "element-wise square root function",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "math"
+      ],
+      "tokens": [
+        "function",
+        "sqrt",
+        "square",
+        "vector",
+        "math",
+        "ascendc",
+        "element-wise",
+        "ascend",
+        "root",
+        "npu"
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-sub",
+      "name": "ascendc-sub",
+      "description": "element-wise subtraction of two tensors",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "simd",
+        "elementwise"
+      ],
+      "tokens": [
+        "of",
+        "two",
+        "simd",
+        "subtraction",
+        "tensors",
+        "vector",
+        "elementwise",
+        "ascendc",
+        "element-wise",
+        "sub",
+        "ascend",
+        "npu"
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-syncall",
+      "name": "ascendc-syncall",
+      "description": "cross-aicore synchronization",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "sync",
+        "multicore"
+      ],
+      "tokens": [
+        "multicore",
+        "syncall",
+        "cross-aicore",
+        "synchronization",
+        "ascendc",
+        "ascend",
+        "sync",
+        "npu"
+      ]
+    }
+  ]
+}

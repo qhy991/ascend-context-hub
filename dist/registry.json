@@ -1,0 +1,620 @@
+{
+  "version": "1.0.0",
+  "generated": "2026-06-13T11:14:39",
+  "count": 20,
+  "docs": [
+    {
+      "id": "ascendc/ascendc-add",
+      "name": "ascendc-add",
+      "description": "Element-wise addition of two tensors",
+      "source": "official",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "simd",
+        "elementwise"
+      ],
+      "languages": [
+        {
+          "language": "ascendc",
+          "versions": [
+            {
+              "version": "8.0",
+              "path": "ascendc/docs/ascendc-add",
+              "files": [
+                "DOC.md"
+              ],
+              "size": 1743,
+              "lastUpdated": "2026-06-13"
+            }
+          ],
+          "recommendedVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-datascopy",
+      "name": "ascendc-datascopy",
+      "description": "Copy data between Global and Local memory",
+      "source": "official",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "mte",
+        "memory",
+        "datamovement"
+      ],
+      "languages": [
+        {
+          "language": "ascendc",
+          "versions": [
+            {
+              "version": "8.0",
+              "path": "ascendc/docs/ascendc-datascopy",
+              "files": [
+                "DOC.md"
+              ],
+              "size": 2052,
+              "lastUpdated": "2026-06-13"
+            }
+          ],
+          "recommendedVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-datascopypad",
+      "name": "ascendc-datascopypad",
+      "description": "Copy data with padding support",
+      "source": "official",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "mte",
+        "memory",
+        "datamovement",
+        "padding"
+      ],
+      "languages": [
+        {
+          "language": "ascendc",
+          "versions": [
+            {
+              "version": "8.0",
+              "path": "ascendc/docs/ascendc-datascopypad",
+              "files": [
+                "DOC.md"
+              ],
+              "size": 2179,
+              "lastUpdated": "2026-06-13"
+            }
+          ],
+          "recommendedVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-div",
+      "name": "ascendc-div",
+      "description": "Element-wise division of two tensors",
+      "source": "official",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "simd",
+        "elementwise"
+      ],
+      "languages": [
+        {
+          "language": "ascendc",
+          "versions": [
+            {
+              "version": "8.0",
+              "path": "ascendc/docs/ascendc-div",
+              "files": [
+                "DOC.md"
+              ],
+              "size": 1753,
+              "lastUpdated": "2026-06-13"
+            }
+          ],
+          "recommendedVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-exp",
+      "name": "ascendc-exp",
+      "description": "Element-wise exponential function",
+      "source": "official",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "math",
+        "activation"
+      ],
+      "languages": [
+        {
+          "language": "ascendc",
+          "versions": [
+            {
+              "version": "8.0",
+              "path": "ascendc/docs/ascendc-exp",
+              "files": [
+                "DOC.md"
+              ],
+              "size": 1576,
+              "lastUpdated": "2026-06-13"
+            }
+          ],
+          "recommendedVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-gelu",
+      "name": "ascendc-gelu",
+      "description": "GELU activation function approximation",
+      "source": "official",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "activation"
+      ],
+      "languages": [
+        {
+          "language": "ascendc",
+          "versions": [
+            {
+              "version": "8.0",
+              "path": "ascendc/docs/ascendc-gelu",
+              "files": [
+                "DOC.md"
+              ],
+              "size": 1904,
+              "lastUpdated": "2026-06-13"
+            }
+          ],
+          "recommendedVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-layernorm",
+      "name": "ascendc-layernorm",
+      "description": "Layer normalization operation",
+      "source": "official",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "normalization"
+      ],
+      "languages": [
+        {
+          "language": "ascendc",
+          "versions": [
+            {
+              "version": "8.0",
+              "path": "ascendc/docs/ascendc-layernorm",
+              "files": [
+                "DOC.md"
+              ],
+              "size": 2088,
+              "lastUpdated": "2026-06-13"
+            }
+          ],
+          "recommendedVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-matmul",
+      "name": "ascendc-matmul",
+      "description": "Matrix multiplication via Cube unit",
+      "source": "official",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "cube",
+        "matmul",
+        "matrix"
+      ],
+      "languages": [
+        {
+          "language": "ascendc",
+          "versions": [
+            {
+              "version": "8.0",
+              "path": "ascendc/docs/ascendc-matmul",
+              "files": [
+                "DOC.md"
+              ],
+              "size": 2151,
+              "lastUpdated": "2026-06-13"
+            }
+          ],
+          "recommendedVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-max",
+      "name": "ascendc-max",
+      "description": "Element-wise maximum of two tensors",
+      "source": "official",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "simd",
+        "elementwise"
+      ],
+      "languages": [
+        {
+          "language": "ascendc",
+          "versions": [
+            {
+              "version": "8.0",
+              "path": "ascendc/docs/ascendc-max",
+              "files": [
+                "DOC.md"
+              ],
+              "size": 1692,
+              "lastUpdated": "2026-06-13"
+            }
+          ],
+          "recommendedVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-min",
+      "name": "ascendc-min",
+      "description": "Element-wise minimum of two tensors",
+      "source": "official",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "simd",
+        "elementwise"
+      ],
+      "languages": [
+        {
+          "language": "ascendc",
+          "versions": [
+            {
+              "version": "8.0",
+              "path": "ascendc/docs/ascendc-min",
+              "files": [
+                "DOC.md"
+              ],
+              "size": 1692,
+              "lastUpdated": "2026-06-13"
+            }
+          ],
+          "recommendedVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-mul",
+      "name": "ascendc-mul",
+      "description": "Element-wise multiplication of two tensors",
+      "source": "official",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "simd",
+        "elementwise"
+      ],
+      "languages": [
+        {
+          "language": "ascendc",
+          "versions": [
+            {
+              "version": "8.0",
+              "path": "ascendc/docs/ascendc-mul",
+              "files": [
+                "DOC.md"
+              ],
+              "size": 1789,
+              "lastUpdated": "2026-06-13"
+            }
+          ],
+          "recommendedVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-pipebarrier",
+      "name": "ascendc-pipebarrier",
+      "description": "Pipeline barrier synchronization",
+      "source": "official",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "sync",
+        "pipeline",
+        "barrier"
+      ],
+      "languages": [
+        {
+          "language": "ascendc",
+          "versions": [
+            {
+              "version": "8.0",
+              "path": "ascendc/docs/ascendc-pipebarrier",
+              "files": [
+                "DOC.md"
+              ],
+              "size": 1773,
+              "lastUpdated": "2026-06-13"
+            }
+          ],
+          "recommendedVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-reducemax",
+      "name": "ascendc-reducemax",
+      "description": "Maximum reduction along tensor elements",
+      "source": "official",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "reduction"
+      ],
+      "languages": [
+        {
+          "language": "ascendc",
+          "versions": [
+            {
+              "version": "8.0",
+              "path": "ascendc/docs/ascendc-reducemax",
+              "files": [
+                "DOC.md"
+              ],
+              "size": 1662,
+              "lastUpdated": "2026-06-13"
+            }
+          ],
+          "recommendedVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-reducesum",
+      "name": "ascendc-reducesum",
+      "description": "Sum reduction along tensor elements",
+      "source": "official",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "reduction"
+      ],
+      "languages": [
+        {
+          "language": "ascendc",
+          "versions": [
+            {
+              "version": "8.0",
+              "path": "ascendc/docs/ascendc-reducesum",
+              "files": [
+                "DOC.md"
+              ],
+              "size": 1593,
+              "lastUpdated": "2026-06-13"
+            }
+          ],
+          "recommendedVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-relu",
+      "name": "ascendc-relu",
+      "description": "ReLU activation function",
+      "source": "official",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "activation"
+      ],
+      "languages": [
+        {
+          "language": "ascendc",
+          "versions": [
+            {
+              "version": "8.0",
+              "path": "ascendc/docs/ascendc-relu",
+              "files": [
+                "DOC.md"
+              ],
+              "size": 1581,
+              "lastUpdated": "2026-06-13"
+            }
+          ],
+          "recommendedVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-sigmoid",
+      "name": "ascendc-sigmoid",
+      "description": "Sigmoid activation function",
+      "source": "official",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "activation"
+      ],
+      "languages": [
+        {
+          "language": "ascendc",
+          "versions": [
+            {
+              "version": "8.0",
+              "path": "ascendc/docs/ascendc-sigmoid",
+              "files": [
+                "DOC.md"
+              ],
+              "size": 1634,
+              "lastUpdated": "2026-06-13"
+            }
+          ],
+          "recommendedVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-softmax",
+      "name": "ascendc-softmax",
+      "description": "Softmax activation along last dimension",
+      "source": "official",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "softmax",
+        "activation"
+      ],
+      "languages": [
+        {
+          "language": "ascendc",
+          "versions": [
+            {
+              "version": "8.0",
+              "path": "ascendc/docs/ascendc-softmax",
+              "files": [
+                "DOC.md"
+              ],
+              "size": 1834,
+              "lastUpdated": "2026-06-13"
+            }
+          ],
+          "recommendedVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-sqrt",
+      "name": "ascendc-sqrt",
+      "description": "Element-wise square root function",
+      "source": "official",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "math"
+      ],
+      "languages": [
+        {
+          "language": "ascendc",
+          "versions": [
+            {
+              "version": "8.0",
+              "path": "ascendc/docs/ascendc-sqrt",
+              "files": [
+                "DOC.md"
+              ],
+              "size": 1493,
+              "lastUpdated": "2026-06-13"
+            }
+          ],
+          "recommendedVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-sub",
+      "name": "ascendc-sub",
+      "description": "Element-wise subtraction of two tensors",
+      "source": "official",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "vector",
+        "simd",
+        "elementwise"
+      ],
+      "languages": [
+        {
+          "language": "ascendc",
+          "versions": [
+            {
+              "version": "8.0",
+              "path": "ascendc/docs/ascendc-sub",
+              "files": [
+                "DOC.md"
+              ],
+              "size": 1763,
+              "lastUpdated": "2026-06-13"
+            }
+          ],
+          "recommendedVersion": "8.0"
+        }
+      ]
+    },
+    {
+      "id": "ascendc/ascendc-syncall",
+      "name": "ascendc-syncall",
+      "description": "Cross-AICore synchronization",
+      "source": "official",
+      "tags": [
+        "ascend",
+        "npu",
+        "ascendc",
+        "sync",
+        "multicore"
+      ],
+      "languages": [
+        {
+          "language": "ascendc",
+          "versions": [
+            {
+              "version": "8.0",
+              "path": "ascendc/docs/ascendc-syncall",
+              "files": [
+                "DOC.md"
+              ],
+              "size": 1503,
+              "lastUpdated": "2026-06-13"
+            }
+          ],
+          "recommendedVersion": "8.0"
+        }
+      ]
+    }
+  ]
+}
